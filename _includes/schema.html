@@ -10,6 +10,14 @@ Data: _data/entity.yml.
 {%- assign website_id = base | append: "/#website" -%}
 {%- assign page_url = page.url | replace: "index.html", "" | absolute_url -%}
 {%- assign og_image = page.image | default: site.default_image | absolute_url -%}
+{%- comment -%} Series: a post's `series`, or a series page's `series_key` (data: _data/series.yml) {%- endcomment -%}
+{%- assign series_key = page.series | default: page.series_key -%}
+{%- assign series_data = site.data.series[series_key] -%}
+{%- if series_data -%}
+{%- assign series_url = "/series/" | append: series_key | append: "/" | absolute_url -%}
+{%- assign series_id = series_url | append: "#series" -%}
+{%- assign series_posts = site.posts | where: "series", series_key | sort: "series_part" -%}
+{%- endif -%}
 {%- if page.description -%}{%- assign page_desc = page.description | strip -%}{%- else -%}{%- assign page_desc = page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 -%}{%- endif -%}
 <script type="application/ld+json">
 {
@@ -63,6 +71,21 @@ Data: _data/entity.yml.
       "inLanguage": {{ site.lang | default: "en" | jsonify }},
       "publisher": { "@id": {{ business_id | jsonify }} }
     },
+    {%- if series_data %}
+    {
+      "@type": "CreativeWorkSeries",
+      "@id": {{ series_id | jsonify }},
+      "name": {{ series_data.title | jsonify }},
+      "description": {{ series_data.intro | jsonify }},
+      "url": {{ series_url | jsonify }},
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ business_id | jsonify }} },
+      "inLanguage": {{ site.lang | default: "en" | jsonify }},
+      "hasPart": [
+        {%- for p in series_posts %}{ "@id": {{ p.url | absolute_url | append: "#article" | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor -%}
+      ]
+    },
+    {%- endif %}
     {%- if page.layout == "post" %}
     {
       "@type": "BlogPosting",
@@ -76,7 +99,12 @@ Data: _data/entity.yml.
       "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
       "author": { "@id": {{ person_id | jsonify }} },
       "publisher": { "@id": {{ business_id | jsonify }} },
+      {%- if series_data and page.series_part %}
+      "isPartOf": [{ "@id": {{ website_id | jsonify }} }, { "@id": {{ series_id | jsonify }} }],
+      "position": {{ page.series_part }},
+      {%- else %}
       "isPartOf": { "@id": {{ website_id | jsonify }} },
+      {%- endif %}
       {%- if page.tags.size > 0 %}
       "keywords": {{ page.tags | join: ", " | jsonify }},
       {%- endif %}
@@ -105,6 +133,9 @@ Data: _data/entity.yml.
       "isPartOf": { "@id": {{ website_id | jsonify }} },
       {%- if page.url == "/" %}
       "about": { "@id": {{ business_id | jsonify }} },
+      {%- endif %}
+      {%- if page.layout == "series" and series_data %}
+      "about": { "@id": {{ series_id | jsonify }} },
       {%- endif %}
       {%- if page.layout == "series" %}
       {%- assign series_parts = site.posts | where: "series", page.series_key | sort: "series_part" %}

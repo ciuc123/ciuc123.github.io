@@ -35,7 +35,7 @@ redirect_from:
           <p class="post-date">{{ post.date | date: "%B %d, %Y" }}{% if s %}<a class="post-series" href="{{ '/series/' | append: post.series | append: '/' | relative_url }}" title="Series: {{ s.title | escape }}"><span class="post-series__label">Series</span> {{ s.short | default: s.title }} · Part {{ post.series_part }} of {{ parts.size }}</a>{% endif %}</p>
           <p class="post-excerpt">{{ post.excerpt | strip_html | truncate: 150 }}</p>
           <div class="post-actions">
-            <a href="{{ post.url }}" class="read-more">Read More</a>
+            <a href="{{ post.url }}" class="read-more">Read more</a>
             {%- if s and post.series_part > 1 %}
             <a href="{{ parts.first.url }}" class="read-series" title="Series: {{ s.title }}">Start with part 1 of the series →</a>
             {%- endif %}
