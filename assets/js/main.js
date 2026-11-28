@@ -121,11 +121,13 @@ if (contactForm) {
   });
 }
 
-// Add active state to navigation links
+// Add active state to navigation links: exact match for Home, section prefix for the rest
+// (so /series/laravel-testing/ highlights Series and a post highlights Posts)
 const currentLocation = location.pathname;
 const menuItems = document.querySelectorAll('.nav-link');
 menuItems.forEach(item => {
-  if(item.getAttribute('href') === currentLocation){
+  const href = item.getAttribute('href');
+  if (href === currentLocation || (href !== '/' && currentLocation.startsWith(href))) {
     item.classList.add('active');
   }
 });

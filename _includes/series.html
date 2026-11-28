@@ -6,7 +6,7 @@ Series names and intros live in _data/series.yml.
 {%- if s -%}
 {%- assign parts = site.posts | where: "series", page.series | sort: "series_part" -%}
 <aside class="series-box" aria-label="Series: {{ s.title }}">
-  <p class="series-box__title">Series: {{ s.title }}{% if page.series_part %} · Part {{ page.series_part }} of {{ parts.size }}{% endif %}</p>
+  <p class="series-box__title">Series: <a href="{{ '/series/' | append: page.series | append: '/' | relative_url }}">{{ s.title }}</a>{% if page.series_part %} · Part {{ page.series_part }} of {{ parts.size }}{% endif %}</p>
   <p class="series-box__intro">{{ s.intro }}</p>
   <ol class="series-box__list">
     {%- for p in parts %}

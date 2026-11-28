@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{%- comment -%}
+One page per series at /series/<slug>/. The page file (series/<slug>.md) sets series_key, title and
+description; the intro and short name come from _data/series.yml, the parts from posts with that series.
+{%- endcomment -%}
+{%- assign s = site.data.series[page.series_key] -%}
+{%- assign parts = site.posts | where: "series", page.series_key | sort: "series_part" -%}
+<div class="series-page series-page--single">
+  <a class="post-back" href="{{ '/series/' | relative_url }}">← All series</a>
+  <p class="series-card__meta">Series · {% include series-span.html %}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="series-page__lead">{{ s.intro }}</p>
+  <a class="btn btn-primary series-page__start" href="{{ parts.first.url | relative_url }}">Start with part 1</a>
+  <ol class="series-parts">
+    {%- for p in parts %}
+    <li class="series-part">
+      <p class="series-part__num">Part {{ p.series_part }} · {{ p.date | date: "%B %d, %Y" }}</p>
+      <h2><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+      <p class="series-part__desc">{{ p.description | default: p.excerpt | strip_html | normalize_whitespace | truncate: 200 }}</p>
+    </li>
+    {%- endfor %}
+  </ol>
+</div>
