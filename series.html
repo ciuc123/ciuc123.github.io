@@ -1,0 +1,29 @@
+---
+layout: default
+title: Series
+description: "Posts that belong together, in reading order: PHP and Laravel upgrades, Laravel testing and security, Vercel Hobby limits and this site's own SEO program."
+permalink: /series/
+---
+
+<div class="series-page">
+  <h1 class="posts-title">Series</h1>
+  <p class="series-page__lead">Posts that belong together, in reading order. Start with part 1, or jump to the part you need.</p>
+  {%- include series-keys.html %}
+  <div class="series-grid">
+  {%- for key in series_keys %}
+    {%- assign s = site.data.series[key] %}
+    {%- assign parts = site.posts | where: "series", key | sort: "series_part" %}
+    <article class="series-card" id="{{ key }}">
+      <p class="series-card__meta">{% include series-span.html %}</p>
+      <h2><a href="{{ parts.first.url | relative_url }}">{{ s.title }}</a></h2>
+      <p class="series-card__intro">{{ s.intro }}</p>
+      <ol class="series-card__parts">
+        {%- for p in parts %}
+        <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+        {%- endfor %}
+      </ol>
+      <a class="series-card__start" href="{{ parts.first.url | relative_url }}">Start with part 1 →</a>
+    </article>
+  {%- endfor %}
+  </div>
+</div>

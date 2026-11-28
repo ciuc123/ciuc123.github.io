@@ -35,6 +35,7 @@ sitemap: false
 ## Optional
 
 - [All posts]({{ "/posts/" | absolute_url }})
+- [All series]({{ "/series/" | absolute_url }}): posts grouped into series, in reading order
 - [Client Zero series]({{ "/posts/2026-11-20-seo-client-zero-1-contact-form/" | absolute_url }}): this site's own SEO and AI-search program, documented task by task
 - [Vercel Hobby CPU series]({{ "/posts/2026-11-24-sentry-uptime-vercel-hobby-cpu/" | absolute_url }}): keeping a Next.js app under the Vercel Hobby free-tier CPU limit, one cause at a time
 - [PHP 8.4 Upgrade series]({{ "/posts/2025-09-14-php-property-hooks-game-changer/" | absolute_url }}): moving Laravel apps to PHP 8.4, from new features to a measured benchmark
