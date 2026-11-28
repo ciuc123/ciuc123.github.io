@@ -37,6 +37,18 @@ jobs:
           bundle _2.7.1_ config set path vendor/bundle
           bundle _2.7.1_ install --jobs 4
 
+      # Each series in _data/series.yml needs a page at series/<slug>.md (layout: series), and the other way round.
+      - name: Check every series has a page
+        run: |
+          ruby -ryaml -e '
+            keys = YAML.load_file("_data/series.yml").keys.sort
+            pages = Dir["series/*.md"].map { |f| File.basename(f, ".md") }.sort
+            missing, orphan = keys - pages, pages - keys
+            puts "Series without a page (add series/<slug>.md): #{missing.join(", ")}" if missing.any?
+            puts "Series pages without a series in _data/series.yml: #{orphan.join(", ")}" if orphan.any?
+            exit(1) if missing.any? || orphan.any?
+            puts "#{keys.size} series, #{pages.size} pages"'
+
       - name: Build site (Jekyll, as GitHub Pages does)
         run: bundle _2.7.1_ exec jekyll build
         env:

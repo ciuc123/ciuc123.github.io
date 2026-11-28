@@ -15,7 +15,7 @@ permalink: /series/
     {%- assign parts = site.posts | where: "series", key | sort: "series_part" %}
     <article class="series-card" id="{{ key }}">
       <p class="series-card__meta">{% include series-span.html %}</p>
-      <h2><a href="{{ parts.first.url | relative_url }}">{{ s.title }}</a></h2>
+      <h2><a href="{{ '/series/' | append: key | append: '/' | relative_url }}">{{ s.title }}</a></h2>
       <p class="series-card__intro">{{ s.intro }}</p>
       <ol class="series-card__parts">
         {%- for p in parts %}
