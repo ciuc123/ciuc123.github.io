@@ -1750,6 +1750,41 @@ article {
       &:hover { color: $secondary-color; }
     }
     .post-date { color: $text-muted; font-size: 0.95rem; }
+    // Series marker next to the date, link to part 1 (data: _data/series.yml)
+    .post-series {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: $secondary-color;
+      font-weight: $font-weight-medium;
+      &::before {
+        content: "·";
+        margin: 0 0.5rem 0 0.4rem;
+        color: $text-muted;
+        font-weight: normal;
+      }
+    }
+    .post-series__label {
+      padding: 0.05rem 0.4rem;
+      border-radius: 4px;
+      background: rgba($secondary-color, 0.12);
+      font-size: 0.7rem;
+      font-weight: $font-weight-semibold;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .post-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.5rem 1.5rem;
+    }
+    .read-series {
+      color: $text-muted;
+      text-decoration: none;
+      font-size: 0.95rem;
+      &:hover { color: $secondary-color; text-decoration: underline; }
+    }
     .read-more {
       color: $secondary-color;
       text-decoration: none;
