@@ -1207,6 +1207,12 @@ p {
 
       .footer-nav {
         justify-content: center;
+
+        // Phones: six links on one row
+        @media (max-width: 420px) {
+          gap: 0.5rem 0.75rem;
+          a { font-size: 0.9rem; }
+        }
       }
 
       .footer-social {
