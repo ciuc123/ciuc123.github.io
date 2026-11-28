@@ -300,8 +300,14 @@ p {
       font-size: 0.9rem;
     }
 
-    // Smallest phones: the AC logo already links home
+    // Smallest phones (320px): five links still have to fit next to the logo
     @media (max-width: 340px) {
+      gap: 0.5rem;
+      font-size: 0.85rem;
+    }
+
+    // Phones: no room for six links, and the AC logo already links home
+    @media (max-width: 420px) {
       .nav-link:first-child {
         display: none;
       }
@@ -1792,6 +1798,85 @@ article {
       &:hover { text-decoration: underline; }
     }
   }
+}
+
+// Series page (/series/, data: _data/series.yml)
+.series-page__lead {
+  color: $text-muted;
+  max-width: 46rem;
+  margin: -1rem 0 2rem;
+  line-height: 1.7;
+}
+
+.series-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+
+  @media (min-width: 900px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.series-card {
+  display: flex;
+  flex-direction: column;
+  background: $background-overlay;
+  border: 1px solid $border-color;
+  border-radius: 10px;
+  padding: 1.75rem;
+
+  @media (max-width: $breakpoint-md) {
+    padding: 1.25rem;
+  }
+
+  h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.4rem;
+    line-height: 1.3;
+    &::after { display: none; }
+    a {
+      color: $text-light;
+      text-decoration: none;
+      &:hover { color: $secondary-color; }
+    }
+  }
+}
+
+.series-card__meta {
+  margin: 0 0 0.4rem;
+  font-size: 0.8rem;
+  font-weight: $font-weight-semibold;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: $secondary-color;
+}
+
+.series-card__intro {
+  color: $text-muted;
+  line-height: 1.7;
+  margin: 0 0 1rem;
+}
+
+.series-card__parts {
+  margin: 0 0 1.25rem 1.25rem;
+  padding: 0;
+  color: $text-muted;
+  li { margin: 0.3rem 0; line-height: 1.5; }
+  a {
+    color: $text-light;
+    text-decoration: none;
+    &:hover { color: $secondary-color; text-decoration: underline; }
+  }
+}
+
+.series-card__start {
+  margin-top: auto;
+  align-self: flex-start;
+  color: $secondary-color;
+  font-weight: $font-weight-medium;
+  text-decoration: none;
+  &:hover { text-decoration: underline; }
 }
 
 // Related posts at the end of each post (_includes/related.html)

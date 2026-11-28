@@ -1,0 +1,7 @@
+{%- comment -%} Sets `series_keys`: series slugs ordered by their newest post (newest first). {%- endcomment -%}
+{%- assign series_keys = "" | split: "" -%}
+{%- for p in site.posts -%}
+  {%- if p.series and site.data.series[p.series] -%}
+    {%- unless series_keys contains p.series -%}{%- assign series_keys = series_keys | push: p.series -%}{%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}

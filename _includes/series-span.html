@@ -1,0 +1,4 @@
+{%- comment -%} Needs `parts`. Prints "N parts · Sep–Nov 2025". {%- endcomment -%}
+{%- assign by_date = parts | sort: "date" -%}
+{%- assign d1 = by_date.first.date | date: "%b %Y" -%}{%- assign d2 = by_date.last.date | date: "%b %Y" -%}
+{{ parts.size }} parts · {% if d1 == d2 %}{{ d1 }}{% else %}{{ d1 }} – {{ d2 }}{% endif %}
