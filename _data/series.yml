@@ -7,3 +7,23 @@ vercel-hobby-cpu:
   short: "Vercel Hobby CPU"
   title: "Vercel Hobby CPU: Staying Under the Free-Tier Limit"
   intro: "A Next.js app on Vercel's free Hobby plan kept running out of its 4 hours of Active CPU. Each part covers one cause or consequence: what used the CPU, how I found it, what I changed, and what Vercel did when the limit was hit."
+
+php-84-upgrade:
+  short: "PHP 8.4 Upgrade"
+  title: "Upgrading Laravel Apps to PHP 8.4"
+  intro: "A set of posts on moving Laravel apps to PHP 8.4, in reading order: what the release adds, how to upgrade in phases, the business case, and a benchmark of what the upgrade actually changes."
+
+laravel-11-upgrade:
+  short: "Laravel 11 Upgrade"
+  title: "Moving a Team to Laravel 11"
+  intro: "A set of posts on moving a team's apps to Laravel 11, in reading order: why the stack is worth it, a step-by-step migration plan, and the slimmer app structure it leaves you with."
+
+laravel-testing:
+  short: "Laravel Testing"
+  title: "Testing Laravel Apps, from Strategy to Tooling"
+  intro: "A set of posts on testing Laravel apps, in reading order: which tests to write, catching N+1 queries with tests, running the suite in Docker-based CI, and debugging tests locally in PhpStorm."
+
+laravel-security:
+  short: "Laravel Security"
+  title: "Security for Laravel Teams"
+  intro: "A set of posts on securing Laravel apps, in reading order: lessons from the PHP security audit, a leaked APP_KEY, Stripe payments, Docker containers, and removing a secret that reached Git history."

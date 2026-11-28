@@ -37,3 +37,7 @@ sitemap: false
 - [All posts]({{ "/posts/" | absolute_url }})
 - [Client Zero series]({{ "/posts/2026-11-20-seo-client-zero-1-contact-form/" | absolute_url }}): this site's own SEO and AI-search program, documented task by task
 - [Vercel Hobby CPU series]({{ "/posts/2026-11-24-sentry-uptime-vercel-hobby-cpu/" | absolute_url }}): keeping a Next.js app under the Vercel Hobby free-tier CPU limit, one cause at a time
+- [PHP 8.4 Upgrade series]({{ "/posts/2025-09-14-php-property-hooks-game-changer/" | absolute_url }}): moving Laravel apps to PHP 8.4, from new features to a measured benchmark
+- [Laravel 11 Upgrade series]({{ "/posts/2025-09-25-laravel-11-php-8-3-performance-revolution/" | absolute_url }}): moving a team to Laravel 11: the case, the migration plan, the slim structure
+- [Laravel Testing series]({{ "/posts/2025-10-22-laravel-testing-strategies/" | absolute_url }}): testing Laravel apps, from which tests to write to CI and PhpStorm debugging
+- [Laravel Security series]({{ "/posts/2025-09-12-php-security-audit-lessons-laravel-developers/" | absolute_url }}): securing Laravel apps: PHP audit lessons, APP_KEY, Stripe, Docker, Git secrets

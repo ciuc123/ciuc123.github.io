@@ -5,6 +5,8 @@ description: "Rotate the secret, then rewrite history with git filter-repo --sen
 date: 2025-08-09
 last_modified_at: 2026-11-20
 tags: [git, security]
+series: laravel-security
+series_part: 5
 tldr:
   - "Rotate or revoke the secret first. Rewriting history removes it from the repository, it doesn't un-leak it."
   - "Use git filter-repo 2.47 or newer with --sensitive-data-removal and --replace-text, in a fresh clone."

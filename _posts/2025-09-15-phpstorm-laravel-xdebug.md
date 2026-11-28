@@ -4,6 +4,8 @@ title: "PhpStorm 2025.1 + Xdebug in Docker for Laravel"
 description: "Set up Xdebug for a Dockerized Laravel app in PhpStorm 2025.1: the new IDE features that help, a working Dockerfile, the configuration and a test run."
 date: 2025-09-15
 tags: [welcome-email, phpstorm, xdebug, docker, laravel]
+series: laravel-testing
+series_part: 4
 ---
 
 As a freelance Laravel developer who has spent countless hours wrestling with debugging setups, I'm excited to share how PhpStorm 2025.1's latest features transform the development experience--especially when combined with a proper Docker + Xdebug configuration.
