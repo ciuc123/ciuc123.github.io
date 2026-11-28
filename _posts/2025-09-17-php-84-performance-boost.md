@@ -4,6 +4,8 @@ title: "PHP 8.4 Performance Boost: Why Upgrade Now"
 description: "A phased plan for moving Laravel apps to PHP 8.4: preparing the environment, the new array functions, property hooks and testing the migration."
 date: 2025-09-17
 tags: [welcome-email, php, php-8.4, performance]
+series: php-84-upgrade
+series_part: 2
 ---
 
 PHP 8.4, released in November 2024, brings significant performance improvements and developer productivity enhancements that directly impact your bottom line. For tech leaders managing Laravel-based applications, this upgrade represents more than just staying current--it's about gaining competitive advantages through faster applications, reduced server costs, and improved developer efficiency.

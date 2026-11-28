@@ -4,6 +4,8 @@ title: "PHP 8.4 Property Hooks: A Practical Guide for Teams"
 description: "How PHP 8.4 property hooks work: virtual properties, validation on set, Laravel integration, tests and performance notes for teams adopting them."
 date: 2025-09-14
 tags: [php, php-8.4]
+series: php-84-upgrade
+series_part: 1
 ---
 
 [PHP 8.4](/posts/2025-09-17-php-84-performance-boost/)'s Property Hooks represent one of the most significant language improvements in recent years, fundamentally changing how backend developers approach object-oriented programming. For hiring managers and tech leads evaluating Laravel developers, understanding this feature isn't just about keeping up with trends--it's about recognizing developers who can write cleaner, more maintainable code that directly impacts your bottom line.

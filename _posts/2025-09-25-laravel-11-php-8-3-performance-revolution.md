@@ -4,6 +4,8 @@ title: "Laravel 11 + PHP 8.3: A Faster Stack for Your Team"
 description: "The case for running Laravel 11 on PHP 8.3, with the tooling, testing strategy and Docker and AWS Lambda setup to move a team's apps over safely."
 date: 2025-09-25
 tags: [laravel, php, performance]
+series: laravel-11-upgrade
+series_part: 1
 ---
 
 **Why This Matters:** Application performance isn't just a technical metric--it directly impacts user retention, conversion rates, and ultimately your bottom line. Recent benchmarks show Laravel applications running on PHP 8.3 see 20-50% performance improvements, while Laravel 11's new features can reduce development time by 30%.

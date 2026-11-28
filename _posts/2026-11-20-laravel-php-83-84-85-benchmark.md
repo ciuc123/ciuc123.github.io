@@ -4,6 +4,8 @@ title: "PHP 8.5 vs 8.4 vs 8.3 for Laravel: a Real-App Benchmark"
 description: "A Laravel 13 app benchmarked on PHP 8.3, 8.4 and 8.5 on three machines: a full request differs by about 2%, while the CPU made a 2x difference."
 date: 2026-11-20
 tags: [laravel, php, php-8.4, performance]
+series: php-84-upgrade
+series_part: 4
 tldr:
   - "A full Laravel 13 request (boot, routing, Eloquent, Blade) ran within about 2% on PHP 8.3, 8.4 and 8.5 on two server CPUs."
   - "PHP 8.5 was the fastest of the three on both servers, by 1.4-2.2% per request, and up to 6% on Blade rendering."

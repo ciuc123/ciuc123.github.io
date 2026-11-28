@@ -4,6 +4,8 @@ title: "Exposed Laravel APP_KEY: the RCE Risk and How to Fix It"
 description: "Why a leaked APP_KEY can lead to remote code execution in Laravel, and how to manage it safely in .env, AWS Secrets Manager, CI checks and Docker."
 date: 2025-09-23
 tags: [laravel, security]
+series: laravel-security
+series_part: 2
 ---
 
 The Laravel ecosystem is facing a critical security crisis. Recent research by GitGuardian and Synacktiv has uncovered that over 600 Laravel applications are currently vulnerable to remote code execution (RCE) attacks due to exposed APP_KEY credentials. As backend developers and tech leaders, this represents one of the most significant security threats we've seen in the PHP ecosystem in 2025.
