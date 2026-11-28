@@ -4,6 +4,8 @@ title: "AI Crawlers Were Eating My Vercel Hobby CPU"
 description: "A crawler walked my job pages and pushed Vercel Hobby CPU over budget. How I found the bots, blocked them by JA4 fingerprint and kept Google with robots.txt."
 date: 2026-11-28
 tags: [vercel, nextjs, bots, robots-txt, free-tier]
+series: vercel-hobby-cpu
+series_part: 3
 tldr:
   - "On Vercel Hobby every signed-out render of a dynamic page costs function CPU, so a crawler walking 13,000 job pages is a CPU bill, not just traffic."
   - "One AWS IP fetched about 400 different job pages in ten minutes. A Vercel Firewall rule on its JA4 TLS fingerprint denied 6,900 of its requests in the next day, before any function ran."

@@ -5,6 +5,8 @@ description: "My Vercel Hobby project hit 3h 55m of its 4h Fluid Active CPU. The
 date: 2026-11-24
 last_modified_at: 2026-11-26
 tags: [vercel, sentry, neon, nextjs, devops, free-tier]
+series: vercel-hobby-cpu
+series_part: 1
 tldr:
   - "Vercel Hobby includes 4 hours of Fluid Active CPU per 30 days; my side project reached 3h 55m with one day to go."
   - "Sentry had auto-created an uptime monitor on 2026-11-15 that loaded my dev site's dashboard every 60 seconds: 8,959 checks in nine days."

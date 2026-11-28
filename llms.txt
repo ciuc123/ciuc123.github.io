@@ -36,3 +36,4 @@ sitemap: false
 
 - [All posts]({{ "/posts/" | absolute_url }})
 - [Client Zero series]({{ "/posts/2026-11-20-seo-client-zero-1-contact-form/" | absolute_url }}): this site's own SEO and AI-search program, documented task by task
+- [Vercel Hobby CPU series]({{ "/posts/2026-11-24-sentry-uptime-vercel-hobby-cpu/" | absolute_url }}): keeping a Next.js app under the Vercel Hobby free-tier CPU limit, one cause at a time

@@ -4,6 +4,8 @@ title: "Vercel Hobby Paused My Projects for 30 Days. Then It Didn't"
 description: "I fixed the cause of my Vercel Hobby CPU overuse, and Vercel still paused every project for 30 days. How the pause works, how I got it lifted, my backup host."
 date: 2026-11-26
 tags: [vercel, nextjs, devops, free-tier, cloud-run]
+series: vercel-hobby-cpu
+series_part: 2
 tldr:
   - "Vercel Hobby counts usage over a rolling 30 days; there is no reset date, so a fix does not bring you back under the limit the next day."
   - "Crossing the Fluid Active CPU limit paused the whole team, five projects, for 30 days (Nov 25 to Dec 25), and every URL answered 402 DEPLOYMENT_DISABLED."
