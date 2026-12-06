@@ -146,7 +146,7 @@ I'm counting this tier as planned, not working, until the switch has been tried 
 
 ## Did it work?
 
-Partly measured. The CDN tier went to production on 2026-11-28. Before it, the firewall and robots.txt work had already cut job-page renders to about 340 a day from crawlers that got through. I haven't recorded a clean before-and-after of the daily CPU since the CDN went live, so I won't quote one here. The deadline that matters is 2026-12-27, when Vercel's one-time raise ends and every day has to fit in 8 minutes.
+Partly measured. The CDN tier was built and tested on dev on 2026-11-28 and reached production with the release of 2026-12-02. Before it, the firewall and robots.txt work had already cut job-page renders to about 340 a day from crawlers that got through. It has been in production for four days, too few for a clean before-and-after of the daily CPU, so I won't quote one here. The deadline that matters is 2026-12-27, when Vercel's one-time raise ends and every day has to fit in 8 minutes.
 
 ## What could come next?
 
