@@ -1,6 +1,6 @@
 ---
 slug: graceful-degradation-tiers-nextjs
-status: drafting
+status: published
 inbox: none (Job Radar, follow-up to ai-crawlers-vercel-hobby-cpu, 2026-12-06)
 ---
 
