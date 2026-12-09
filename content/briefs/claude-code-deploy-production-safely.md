@@ -34,7 +34,7 @@ inbox: none (series "Claude Code as My Team", part 3)
 
 I let Claude Code deploy to production.
 
-It has never improvised a single command there.
+It doesn't improvise commands there.
 
 The trick is boring: it runs one script I wrote, and only when I ask.
 
