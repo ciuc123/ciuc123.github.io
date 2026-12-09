@@ -27,3 +27,8 @@ laravel-security:
   short: "Laravel Security"
   title: "Security for Laravel Teams"
   intro: "A set of posts on securing Laravel apps, in reading order: lessons from the PHP security audit, a leaked APP_KEY, Stripe payments, Docker containers, and removing a secret that reached Git history."
+
+claude-code-team:
+  short: "Claude Code as My Team"
+  title: "Claude Code as My Team: What Went Wrong, What I Kept"
+  intro: "Eight weeks building Job Radar, a Next.js and Claude app, alone with Claude Code doing most of the typing. Each part is one lesson with the real numbers: the outcome, the rules file, deploys, unattended agents and the AI features inside the product."
