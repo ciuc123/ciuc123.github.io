@@ -116,7 +116,7 @@ The rest of this series is the part that worked: the rules file that keeps Claud
 
 - Job Radar's repository: git history (commits, pull requests, migrations) as of December 9, 2026, and its plan's "The freeze" section
 - My own bet file and weekly log for Bet 1 (private notes, quoted above)
-- [Claude Code documentation](https://docs.claude.com/en/docs/claude-code/overview)
+- [Claude Code documentation](https://code.claude.com/docs/en/overview)
 - [Vercel Hobby CPU series](/series/vercel-hobby-cpu/), for the free-tier side of the same project
 
 *The agent will always offer you another feature. It will never send the first message for you.*
