@@ -41,14 +41,12 @@ permalink: /projects/
           <li>Custom shortcuts for Select Next / Previous Tab work too</li>
         </ul>
         <p class="project-stack">Java · IntelliJ Platform · GitHub Actions</p>
-        <p class="project-badges">
-          <a href="https://plugins.jetbrains.com/plugin/36314-terminal-tab-switch-shortcuts" target="_blank" rel="noopener">
+        <div class="project-links">
+          <a class="project-badges" href="https://plugins.jetbrains.com/plugin/36314-terminal-tab-switch-shortcuts" target="_blank" rel="noopener">
             <img src="https://img.shields.io/jetbrains/plugin/d/36314?label=downloads" alt="Downloads on JetBrains Marketplace" height="20" loading="lazy">
             <img src="https://img.shields.io/jetbrains/plugin/v/36314?label=version" alt="Latest version on JetBrains Marketplace" height="20" loading="lazy">
             <img src="https://img.shields.io/jetbrains/plugin/r/rating/36314?label=rating" alt="Rating on JetBrains Marketplace" height="20" loading="lazy">
           </a>
-        </p>
-        <div class="project-links">
           <a href="https://plugins.jetbrains.com/plugin/36314-terminal-tab-switch-shortcuts" class="btn btn-primary" target="_blank" rel="noopener">Marketplace</a>
           <a href="https://github.com/ciuc123/phpstorm-terminal-tabs" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
         </div>
