@@ -1293,22 +1293,6 @@ p {
     margin-bottom: 1.5rem;
   }
 
-  .project-badges {
-    margin: -0.75rem 0 1.5rem;
-
-    a {
-      display: inline-flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-
-    img {
-      display: block;
-      height: 20px;
-      width: auto;
-    }
-  }
-
   .project-links {
     display: flex;
     flex-wrap: wrap;
@@ -1318,6 +1302,22 @@ p {
 
     .btn {
       padding: 10px 22px;
+    }
+
+    // Marketplace stats: a line of their own above the buttons, inside the
+    // card's last grid row (the cards are a 6-row subgrid; a 7th child breaks it).
+    .project-badges {
+      flex-basis: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.25rem;
+
+      img {
+        display: block;
+        height: 20px;
+        width: auto;
+      }
     }
   }
 }
