@@ -37,7 +37,7 @@ A working product, more complete than anything I'd have built alone in that time
 
 It does real things: it reads ten public job feeds twice a day, scores every job against each person's profile with rules, emails a daily digest, runs an optional Claude fit analysis on a job, writes a CV for one job without inventing facts, and has GDPR export and erasure. It runs on free tiers, which is its own story: [the Vercel Hobby CPU series](/series/vercel-hobby-cpu/).
 
-<!-- TODO(owner): your total hours over the eight weeks, and the share of code you'd say Claude Code wrote (the git history can't tell: its commits carry my name). -->
+I put in around ten hours a week, mostly evenings. Claude Code wrote most of the code; I wrote the plans, reviewed the changes and made the decisions. The git history can't show that split: its commits carry my name.
 
 ## What was the bet, and how did it end?
 
@@ -55,8 +55,7 @@ It ended on December 9, a week early, because the answer was already clear:
 | Invitations sent | 0 (the tracker has its header row and nothing else) |
 | Paying users | 0 |
 | Commits from November 13 to the freeze | 265 |
-
-<!-- TODO(owner): sign-ups at the freeze, if you want that number in. -->
+| People who signed up | 2 (one of them applied for a job through it) |
 
 ## Why did zero invitations go out?
 
