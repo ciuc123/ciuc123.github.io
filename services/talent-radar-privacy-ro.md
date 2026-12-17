@@ -19,9 +19,9 @@ Dacă un recrutor sau o companie te-a contactat și ți-a dat acest link, numele
 
 ## Cine răspunde de datele tale
 
-Operatorul este **[TODO: denumirea legală] PFA**, [TODO: sediul], CUI [TODO: CUI].
+Operatorul este **Ciuculescu Dan Andrei Persoana Fizica Autorizata** (PFA), cu sediul în Strada Drajna 3A, sc. B, et. 7, ap. 68, cam. 1, sector 6, 060764 București, CUI 45174783.
 
-Contact pentru date personale: **[TODO: e-mail de contact]**.
+Contact pentru date personale: **[privacy@ciuculescu.com](mailto:privacy@ciuculescu.com)**.
 
 Poți depune plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal, ANSPDCP ([www.dataprotection.ro](https://www.dataprotection.ro)).
 
@@ -72,12 +72,9 @@ Un model AI (Claude API, de la Anthropic) citește doar fragmentul public din re
 - să îți respecte opoziția;
 - să șteargă datele în cel mult 6 luni.
 
-**Furnizori care lucrează pentru mine:**
+**Furnizor care lucrează pentru mine:** Anthropic (nota AI), cu sediul în SUA. Primește doar fragmentul public din rezultatul căutării. Transferul în SUA este acoperit de clauzele contractuale standard din acordul de prelucrare a datelor al Anthropic.
 
-- Brave Search (căutare), cu sediul în SUA.
-- Anthropic (nota AI), cu sediul în SUA.
-
-Transferurile în SUA se bazează pe Cadrul UE-SUA privind protecția datelor (Data Privacy Framework) sau pe clauze contractuale standard. [TODO: confirmă care se aplică pentru Brave și care pentru Anthropic, apoi numește-l pentru fiecare.]
+**Brave Search** este o sursă, nu un destinatar: îi trimit căutări despre posturi, competențe și companii, niciodată numele tău sau alte date despre tine.
 
 ## Cât timp le păstrez
 
@@ -101,7 +98,7 @@ Poți cere:
 
 Poți depune și plângere la ANSPDCP.
 
-**Cum:** scrie la [TODO: e-mail de contact]. Răspund în cel mult o lună.
+**Cum:** scrie la [privacy@ciuculescu.com](mailto:privacy@ciuculescu.com). Răspund în cel mult o lună.
 
 **Ce se întâmplă când te opui sau ceri ștergerea:** te șterg peste tot și păstrez doar o amprentă unidirecțională a adresei profilului tău, ca viitoarele căutări să te sară. Anunț și clienții care au primit datele tale.
 

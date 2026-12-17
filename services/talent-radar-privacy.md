@@ -19,9 +19,9 @@ If a recruiter or company contacted you and gave you this link, your name came u
 
 ## Who is responsible for your data
 
-The controller is **[TODO: legal name] PFA**, [TODO: registered address], CUI [TODO: CUI].
+The controller is **Ciuculescu Dan Andrei Persoana Fizica Autorizata** (PFA), Strada Drajna 3A, sc. B, et. 7, ap. 68, cam. 1, sector 6, 060764 București, Romania, CUI 45174783.
 
-Privacy contact: **[TODO: privacy email]**.
+Privacy contact: **[privacy@ciuculescu.com](mailto:privacy@ciuculescu.com)**.
 
 You can complain to the Romanian data protection authority, ANSPDCP ([www.dataprotection.ro](https://www.dataprotection.ro)).
 
@@ -72,12 +72,9 @@ An AI model (Anthropic's Claude API) reads only the public search snippet and su
 - honour your objection;
 - delete your data within 6 months.
 
-**Service providers acting for me:**
+**Service provider acting for me:** Anthropic (AI rating), based in the US. It receives only the public search snippet. The transfer to the US is covered by the Standard Contractual Clauses in Anthropic's data processing addendum.
 
-- Brave Search (search), based in the US.
-- Anthropic (AI rating), based in the US.
-
-Transfers to the US rely on the EU-US Data Privacy Framework or on Standard Contractual Clauses. [TODO: confirm which one applies to Brave and which to Anthropic, then name it for each.]
+**Brave Search** is a source, not a recipient: I send it searches about roles, skills and companies, never your name or other details about you.
 
 ## How long I keep it
 
@@ -101,7 +98,7 @@ You can ask for:
 
 You can also complain to ANSPDCP.
 
-**How:** email [TODO: privacy email]. I answer within one month.
+**How:** email [privacy@ciuculescu.com](mailto:privacy@ciuculescu.com). I answer within one month.
 
 **What happens when you object or ask for erasure:** I delete you everywhere and keep only a one-way hash of your profile URL, so future searches skip you. I also tell the clients who received your details.
 
