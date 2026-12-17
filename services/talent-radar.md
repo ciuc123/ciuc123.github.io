@@ -91,13 +91,14 @@ permalink: /services/talent-radar/
       </div>
       <div class="expertise-item">
         <h3>GDPR-minded</h3>
-        <p>You are the controller, I process on your instruction for one hiring process, under a short data processing agreement signed with the order.</p>
+        <p>You get the shortlist for one role under written terms: use it only for that hiring, give each person my privacy notice when you first contact them, and honour any objection.</p>
       </div>
       <div class="expertise-item">
-        <h3>Deleted after delivery</h3>
-        <p>The role's data is deleted 30 days after delivery. Only the shortlist leaves my machine.</p>
+        <h3>Deleted on a schedule</h3>
+        <p>People you receive are deleted 6 months after delivery, on your side and mine. Only the shortlist leaves my machine.</p>
       </div>
     </div>
+    <p>The full notice for the people on a shortlist: <a href="{{ '/services/talent-radar/privacy/' | relative_url }}">Talent Radar privacy notice</a> (<a href="{{ '/services/talent-radar/privacy/ro/' | relative_url }}" lang="ro">în română</a>).</p>
   </div>
 </section>
 
