@@ -21,6 +21,9 @@ contact_form:
 
 # Build settings
 markdown: kramdown
+# Posts dated in the future stay out of the build until their date (GitHub Pages' default, written out because
+# scheduled posts rely on it). .github/workflows/publish-scheduled.yml rebuilds the site on the day.
+future: false
 theme: minima
 plugins:
   - jekyll-feed
