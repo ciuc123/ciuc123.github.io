@@ -9,7 +9,7 @@ lang: ro
 <article class="post">
   <a class="post-back" href="{{ '/services/talent-radar/' | relative_url }}">← Talent Radar</a>
   <h1>Talent Radar: notă de informare privind datele personale</h1>
-  <small>Versiunea 1.0 · Actualizată la 2026-12-17 · <a href="{{ '/services/talent-radar/privacy/' | relative_url }}" lang="en" hreflang="en">Read in English</a></small>
+  <small>Versiunea 1.1 · Actualizată la 2026-12-17 · <a href="{{ '/services/talent-radar/privacy/' | relative_url }}" lang="en" hreflang="en">Read in English</a></small>
 
 <div class="post-body" markdown="1">
 
@@ -35,7 +35,8 @@ Găsesc specialiști IT prin rezultate publice de căutare și îi recomand comp
 
 ## De unde provin datele
 
-- Rezultate publice ale motoarelor de căutare (Brave Search API) pentru profiluri LinkedIn, GitHub și de pe platforme de freelancing.
+- Rezultate publice ale motoarelor de căutare, prin Brave Search API sau Serper (rezultate Google), pentru profiluri LinkedIn, GitHub și de pe platforme de freelancing.
+- Exa, un serviciu de căutare de persoane: descriu postul în cuvinte simple și păstrez doar profilurile LinkedIn pe care le returnează.
 - Date publice din profilurile GitHub și Stack Overflow, prin API-urile lor.
 
 ## Ce păstrez
@@ -74,7 +75,7 @@ Un model AI (Claude API, de la Anthropic) citește doar fragmentul public din re
 
 **Furnizor care lucrează pentru mine:** Anthropic (nota AI), cu sediul în SUA. Primește doar fragmentul public din rezultatul căutării. Transferul în SUA este acoperit de clauzele contractuale standard din acordul de prelucrare a datelor al Anthropic.
 
-**Brave Search** este o sursă, nu un destinatar: îi trimit căutări despre posturi, competențe și companii, niciodată numele tău sau alte date despre tine.
+**Furnizorii de căutare** (Brave Search, Serper și Exa, toți cu sediul în SUA) sunt surse: le trimit căutări despre posturi, competențe și companii. O excepție: înainte să dau unui client linkul profilului tău, verific că încă funcționează căutând chiar linkul, prin Brave Search sau Serper. Linkul conține adesea numele tău. Nu le trimit nimic altceva despre tine.
 
 ## Cât timp le păstrez
 
@@ -102,9 +103,14 @@ Poți depune și plângere la ANSPDCP.
 
 **Ce se întâmplă când te opui sau ceri ștergerea:** te șterg peste tot și păstrez doar o amprentă unidirecțională a adresei profilului tău, ca viitoarele căutări să te sară. Anunț și clienții care au primit datele tale.
 
+## Modificări
+
+- **1.1 (2026-12-17):** am adăugat Serper și Exa ca surse, și verificarea linkurilor.
+- **1.0 (2026-12-17):** prima versiune.
+
 ## Cum citezi această notă
 
-> Nota de informare Talent Radar (v1.0, 2026-12-17): cum a fost găsit profilul tău public, ce se păstrează și cum te poți opune: https://ciuculescu.com/services/talent-radar/privacy/ro/
+> Nota de informare Talent Radar (v1.1, 2026-12-17): cum a fost găsit profilul tău public, ce se păstrează și cum te poți opune: https://ciuculescu.com/services/talent-radar/privacy/ro/
 
 </div>
 </article>

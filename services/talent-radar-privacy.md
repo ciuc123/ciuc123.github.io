@@ -9,7 +9,7 @@ lang: en
 <article class="post">
   <a class="post-back" href="{{ '/services/talent-radar/' | relative_url }}">← Talent Radar</a>
   <h1>Talent Radar privacy notice</h1>
-  <small>Version 1.0 · Last updated 2026-12-17 · <a href="{{ '/services/talent-radar/privacy/ro/' | relative_url }}" lang="ro" hreflang="ro">Citește în română</a></small>
+  <small>Version 1.1 · Last updated 2026-12-17 · <a href="{{ '/services/talent-radar/privacy/ro/' | relative_url }}" lang="ro" hreflang="ro">Citește în română</a></small>
 
 <div class="post-body" markdown="1">
 
@@ -35,7 +35,8 @@ I find IT professionals through public search results and put them forward to co
 
 ## Where your data comes from
 
-- Public search-engine results (the Brave Search API) for LinkedIn, GitHub and freelance-marketplace profiles.
+- Public search-engine results, through the Brave Search API or Serper (Google results), for LinkedIn, GitHub and freelance-marketplace profiles.
+- Exa, a people-search service: I describe the role in plain words and keep only the LinkedIn profiles it returns.
 - Public GitHub and Stack Overflow profile data, through their APIs.
 
 ## What I keep
@@ -74,7 +75,7 @@ An AI model (Anthropic's Claude API) reads only the public search snippet and su
 
 **Service provider acting for me:** Anthropic (AI rating), based in the US. It receives only the public search snippet. The transfer to the US is covered by the Standard Contractual Clauses in Anthropic's data processing addendum.
 
-**Brave Search** is a source, not a recipient: I send it searches about roles, skills and companies, never your name or other details about you.
+**Search providers** (Brave Search, Serper and Exa, all based in the US) are sources: I send them searches about roles, skills and companies. One exception: before I give your profile link to a client, I check that it still works by searching for the link itself through Brave Search or Serper. The link often contains your name. Nothing else about you is sent to them.
 
 ## How long I keep it
 
@@ -102,9 +103,14 @@ You can also complain to ANSPDCP.
 
 **What happens when you object or ask for erasure:** I delete you everywhere and keep only a one-way hash of your profile URL, so future searches skip you. I also tell the clients who received your details.
 
+## Changes
+
+- **1.1 (2026-12-17):** added Serper and Exa as sources, and the link check.
+- **1.0 (2026-12-17):** first version.
+
 ## How to cite this notice
 
-> Talent Radar privacy notice (v1.0, 2026-12-17): how your public profile was found, what is kept and how to object: https://ciuculescu.com/services/talent-radar/privacy/
+> Talent Radar privacy notice (v1.1, 2026-12-17): how your public profile was found, what is kept and how to object: https://ciuculescu.com/services/talent-radar/privacy/
 
 </div>
 </article>
