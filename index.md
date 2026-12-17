@@ -7,7 +7,7 @@ permalink: /
 <section class="hero section--full">
   <div class="hero-content inner">
     <h1>Andrei Ciuculescu</h1>
-    <h2>Laravel Backend & DevOps Specialist</h2>
+    <h2>Laravel & AI-Assisted Development</h2>
     <p class="hero-subtitle">Building robust web solutions for SMBs since 2010</p>
     <div class="hero-buttons">
       <a href="/contact/" class="btn btn-primary" data-cta="home-hero">Get in Touch</a>
@@ -26,35 +26,38 @@ permalink: /
         </div>
         <h3>Laravel Development</h3>
         <ul>
-          <li>Custom backend systems</li>
-          <li>REST API development</li>
-          <li>Legacy app modernization</li>
-          <li>Database optimization</li>
+          <li>PHP 8.4 and Laravel upgrades</li>
+          <li>Taking over legacy apps</li>
+          <li>Backends and REST APIs</li>
+          <li>Speed and database tuning</li>
         </ul>
+        <a href="/services/laravel/" class="service-card__link" data-cta="home-service-laravel">Learn more <span aria-hidden="true">&rarr;</span></a>
       </div>
       <div class="service-card">
         <div class="service-icon">
-          {% include icon.html name="server" %}
+          {% include icon.html name="sparkles" %}
         </div>
-        <h3>DevOps Solutions</h3>
+        <h3>AI-Assisted Development</h3>
         <ul>
-          <li>CI/CD pipeline setup</li>
-          <li>Server optimization</li>
-          <li>Cloud infrastructure</li>
-          <li>Deployment automation</li>
+          <li>Claude Code set up for your team</li>
+          <li>Rules that tests enforce</li>
+          <li>Safe AI deploys and agents</li>
+          <li>Architecture and code reviews</li>
         </ul>
+        <a href="/services/ai-assisted-development/" class="service-card__link" data-cta="home-service-ai-dev">Learn more <span aria-hidden="true">&rarr;</span></a>
       </div>
       <div class="service-card">
         <div class="service-icon">
-          {% include icon.html name="cogs" %}
+          {% include icon.html name="search" %}
         </div>
-        <h3>Technical Consulting</h3>
+        <h3>SEO &amp; AI Search Visibility</h3>
         <ul>
-          <li>Architecture reviews</li>
-          <li>Performance audits</li>
-          <li>Code quality analysis</li>
-          <li>Team mentoring</li>
+          <li>Technical SEO audit and fixes</li>
+          <li>Readable by ChatGPT and Claude</li>
+          <li>Structured data and speed</li>
+          <li>Automated checks on every change</li>
         </ul>
+        <a href="/services/seo-ai-search/" class="service-card__link" data-cta="home-service-seo">Learn more <span aria-hidden="true">&rarr;</span></a>
       </div>
       <div class="service-card">
         <div class="service-icon">
@@ -67,6 +70,7 @@ permalink: /
           <li>30+ ranked candidates in 3 workdays</li>
           <li>Public profiles only, GDPR-minded</li>
         </ul>
+        <a href="/services/talent-radar/" class="service-card__link" data-cta="home-service-talent-radar">Learn more <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
   </div>
@@ -86,12 +90,12 @@ permalink: /
         </div>
       </div>
       <div class="skill-category">
-        <h4>DevOps</h4>
+        <h4>AI &amp; Search</h4>
         <div class="skill-tags">
-          <span class="skill-tag">Docker</span>
-          <span class="skill-tag">AWS</span>
-          <span class="skill-tag">CI/CD</span>
-          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Claude Code</span>
+          <span class="skill-tag">LLM evals</span>
+          <span class="skill-tag">Technical SEO</span>
+          <span class="skill-tag">Schema.org</span>
         </div>
       </div>
       <div class="skill-category">

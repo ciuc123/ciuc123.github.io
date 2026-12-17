@@ -523,6 +523,25 @@ p {
     }
   }
 
+  // Whole card clickable: the link's ::after covers the card (card is position: relative)
+  .service-card__link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: $secondary-color;
+    font-weight: 600;
+    text-decoration: none;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+    }
+  }
+
+  .service-card:has(.service-card__link) {
+    cursor: pointer;
+  }
+
   .service-card {
     background: $background-overlay;
     border: 1px solid $border-color;
