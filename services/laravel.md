@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Laravel Development
-description: "Laravel development since 2010: upgrades to PHP 8.4 and Laravel 11, taking over legacy apps, REST APIs, tests and performance work for small and medium businesses."
+description: "Laravel development since 2010: PHP 8.4 and Laravel upgrades, legacy app takeovers, REST APIs, tests and speed work for small and medium businesses."
 permalink: /services/laravel/
 ---
 

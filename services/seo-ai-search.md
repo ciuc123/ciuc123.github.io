@@ -1,7 +1,7 @@
 ---
 layout: default
 title: SEO & AI Search Visibility
-description: "Technical SEO and AI search visibility: an audit and fixes so Google and AI assistants like ChatGPT and Claude can find, understand and cite your site. Indexing, schema, crawlers, speed."
+description: "Technical SEO and AI search visibility: an audit and fixes so Google and AI assistants like ChatGPT and Claude can find, understand and cite your site."
 permalink: /services/seo-ai-search/
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: AI-Assisted Development
-description: "Set up Claude Code for your development team: CLAUDE.md rules that tests enforce, safe AI deploys, unattended agents that don't break things, and Claude features inside your product with evals."
+description: "Claude Code set up for your dev team: CLAUDE.md rules backed by tests, safe AI deploys, unattended agents, and Claude features with evals."
 permalink: /services/ai-assisted-development/
 ---
 

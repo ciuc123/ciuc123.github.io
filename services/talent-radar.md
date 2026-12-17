@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Talent Radar
-description: "Talent Radar: ranked shortlists of candidates for hard-to-fill tech roles in Romania, such as D365 F&O, SAP ABAP and Salesforce. Delivered in 3 workdays, from public profiles only."
+description: "Ranked shortlists for hard-to-fill tech roles in Romania: D365 F&O, SAP, Salesforce. 30+ candidates in 3 workdays, from public profiles only."
 permalink: /services/talent-radar/
 ---
 
