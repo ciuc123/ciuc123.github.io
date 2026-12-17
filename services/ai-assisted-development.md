@@ -23,13 +23,14 @@ permalink: /services/ai-assisted-development/
       <blockquote>
         Eight weeks building a Next.js and Claude product alone, with Claude Code doing most of the typing: 983 commits and 307 merged pull requests. I know what breaks, and what to put in place so it doesn't.
       </blockquote>
+      <p><a href="/series/claude-code-team/" data-cta="ai-dev-series">Read the series: Claude Code as My Team &rarr;</a></p>
       <div class="principles">
         <div class="principle">
-          <h4>983 commits</h4>
+          <h4><a href="/posts/2026-12-15-claude-code-983-commits-0-paying-users/">983 commits</a></h4>
           <p>One developer and Claude Code, eight weeks</p>
         </div>
         <div class="principle">
-          <h4>307 merged PRs</h4>
+          <h4><a href="/series/claude-code-team/">307 merged PRs</a></h4>
           <p>Each one through tests and review rules</p>
         </div>
         <div class="principle">
