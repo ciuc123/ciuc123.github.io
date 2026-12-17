@@ -1,13 +1,13 @@
 # Who's behind the site: one source for the structured data (_includes/schema.html), the author box
 # (_includes/author.html) and llms.txt. Only facts already stated on the site.
 name: Andrei Ciuculescu
-job_title: Laravel Backend & DevOps Specialist
+job_title: Laravel & AI-Assisted Development
 summary: >-
-  Laravel backend developer and DevOps specialist in Bucharest, Romania, building and maintaining web
-  applications for small and medium businesses since 2010.
-credential: Laravel backend & DevOps specialist since 2010, based in Bucharest
+  Laravel backend developer in Bucharest, Romania, building and maintaining web applications for small
+  and medium businesses since 2010, and setting up AI-assisted development with Claude Code.
+credential: Laravel backend developer since 2010, based in Bucharest
 image: ""   # a photo of Andrei, e.g. /assets/andrei.jpg (square, at least 400x400). Empty = no photo yet.
-business_name: Andrei Ciuculescu, Laravel & DevOps
+business_name: Andrei Ciuculescu, Laravel & AI-Assisted Development
 area_served: Europe
 locality: Bucharest
 country: RO
@@ -18,7 +18,9 @@ same_as:
 knows_about:
   - Laravel
   - PHP
-  - DevOps
+  - Claude Code
+  - AI-assisted development
+  - Technical SEO
   - CI/CD
   - Docker
   - AWS
@@ -32,12 +34,15 @@ knows_about:
   - Application performance
 services:
   - name: Laravel Development
-    items: [Custom backend systems, REST API development, Legacy app modernization, Database optimization]
-  - name: DevOps Solutions
-    items: [CI/CD pipeline setup, Server optimization, Cloud infrastructure, Deployment automation]
-  - name: Technical Consulting
-    items: [Architecture reviews, Performance audits, Code quality analysis, Team mentoring]
+    url: /services/laravel/
+    items: [PHP and Laravel upgrades, Legacy app takeover, Backends and REST APIs, Speed and database tuning]
+  - name: AI-Assisted Development
+    url: /services/ai-assisted-development/
+    items: [Claude Code setup for teams, CLAUDE.md rules enforced by tests, Safe AI deploys and agents, Architecture and code reviews]
+  - name: SEO & AI Search Visibility
+    url: /services/seo-ai-search/
+    items: [Technical SEO audit and fixes, AI crawler access and llms.txt, Structured data, Page speed]
   - name: Talent Radar
     url: /services/talent-radar/
-    items: [Shortlists for hard-to-fill tech roles, Niche stacks like D365 F&O, SAP and Salesforce, Ranked candidates in 3 workdays]
+    items: [Shortlists for hard-to-fill tech roles, "Niche stacks: D365 F&O, SAP, Salesforce", Ranked candidates in 3 workdays]
 availability: Accepting projects of 20+ hours/week, 1-6 months preferred; replies within 24 business hours.

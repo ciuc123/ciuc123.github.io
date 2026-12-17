@@ -1,7 +1,7 @@
 ---
 layout: default
 title: About
-description: "Andrei Ciuculescu, Laravel backend and DevOps specialist in Bucharest since 2010: core expertise, technical philosophy and how projects run."
+description: "Andrei Ciuculescu, Laravel backend developer in Bucharest since 2010: core expertise, technical philosophy and how projects run."
 permalink: /about/
 ---
 
@@ -21,8 +21,8 @@ permalink: /about/
         <p>Deep expertise in Laravel framework, from rapid prototyping to enterprise-scale applications. Specialized in creating maintainable, testable backends with modern PHP practices.</p>
       </div>
       <div class="expertise-item">
-        <h3>DevOps for SMBs</h3>
-        <p>Practical DevOps solutions tailored for small and medium businesses. Focus on cost-effective automation, reliable deployments, and scalable infrastructure.</p>
+        <h3>AI-Assisted Development</h3>
+        <p>Claude Code set up so it helps a team instead of creating mess: rules backed by tests, safe deploys and agents that can run unattended. Learned building a product with it, commit by commit.</p>
       </div>
       <div class="expertise-item">
         <h3>Database Optimization</h3>
