@@ -12,7 +12,7 @@ sitemap: false
 
 ## Services
 {% for s in e.services %}
-- [{{ s.name }}]({{ "/#services" | absolute_url }}): {{ s.items | join: ", " }}
+- [{{ s.name }}]({{ s.url | default: "/#services" | absolute_url }}): {{ s.items | join: ", " }}
 {%- endfor %}
 
 ## Contact

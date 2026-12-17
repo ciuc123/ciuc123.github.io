@@ -67,6 +67,7 @@ permalink: /
           <li>30+ ranked candidates in 3 workdays</li>
           <li>Public profiles only, GDPR-minded</li>
         </ul>
+        <a href="/services/talent-radar/" class="service-card__link" data-cta="home-service-talent-radar">Learn more <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
   </div>

@@ -37,4 +37,7 @@ services:
     items: [CI/CD pipeline setup, Server optimization, Cloud infrastructure, Deployment automation]
   - name: Technical Consulting
     items: [Architecture reviews, Performance audits, Code quality analysis, Team mentoring]
+  - name: Talent Radar
+    url: /services/talent-radar/
+    items: [Shortlists for hard-to-fill tech roles, Niche stacks like D365 F&O, SAP and Salesforce, Ranked candidates in 3 workdays]
 availability: Accepting projects of 20+ hours/week, 1-6 months preferred; replies within 24 business hours.
