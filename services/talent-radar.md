@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Talent Radar
-description: "Ranked shortlists for hard-to-fill tech roles in Romania: D365 F&O, SAP, Salesforce. 30+ candidates in 3 workdays, from public profiles only."
+description: "Ranked shortlists for hard-to-fill tech roles in Romania: D365 F&O, SAP, Salesforce. 30+ candidates in 3 workdays, from public profiles only. €190 per role."
 permalink: /services/talent-radar/
 ---
 
@@ -71,11 +71,11 @@ permalink: /services/talent-radar/
       </div>
       <div class="approach-item">
         <h4>2. Get the shortlist</h4>
-        <p>30+ people, ranked by tier, each with headline, a one-line reason and a link to the public profile. Fewer than 15 good matches, and you pay nothing.</p>
+        <p>30+ people, ranked by tier, each with headline, a one-line reason and a link to the public profile. €190 per role. Fewer than 15 good matches, and you pay nothing.</p>
       </div>
       <div class="approach-item">
         <h4>3. Reach out</h4>
-        <p>Pick the people you want and contact them yourself. Need more? Ask for the full list or a weekly refresh of new people.</p>
+        <p>Pick the people you want and contact them yourself. Hire one of them within 6 months, and you pay €500 more. Hire nobody, and the €190 was all.</p>
       </div>
     </div>
   </div>
@@ -106,9 +106,10 @@ permalink: /services/talent-radar/
   <div class="inner">
     <div class="availability-content">
       <h2>Have a role you can't fill?</h2>
-      <p>Pricing is per role and depends on the stack and how wide the search is. Tell me about the role and I'll reply within 24 business hours with a quote.</p>
+      <p><strong>€190 per role</strong> for the ranked shortlist, and <strong>€500 more only if you hire</strong> someone from it. At most €690 for a hire, under a tenth of a typical agency fee. Fewer than 15 good matches, and you pay nothing.</p>
+      <p>Several roles open, or one that stays open? Ask about the full list, a 3-role pack or a weekly refresh of new people. Tell me about the role and I'll reply within 24 business hours.</p>
       <div class="hero-buttons">
-        <a href="/contact/" class="btn btn-primary" data-cta="talent-radar-footer">Ask for a quote</a>
+        <a href="/contact/" class="btn btn-primary" data-cta="talent-radar-footer">Send me a role</a>
       </div>
     </div>
   </div>
