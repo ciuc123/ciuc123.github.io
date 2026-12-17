@@ -56,6 +56,18 @@ permalink: /
           <li>Team mentoring</li>
         </ul>
       </div>
+      <div class="service-card">
+        <div class="service-icon">
+          {% include icon.html name="radar" %}
+        </div>
+        <h3>Talent Radar</h3>
+        <ul>
+          <li>Shortlists for hard-to-fill tech roles</li>
+          <li>Niche stacks: D365, SAP, Salesforce</li>
+          <li>30+ ranked candidates in 3 workdays</li>
+          <li>Public profiles only, GDPR-minded</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
